@@ -33,6 +33,8 @@ Our purpose is not merely to discover numerical patterns, but to establish what 
 | Введение в цикл «Математические теоремы Библии» | [Читать](00-Introduction.md) | [Оригинал](https://proza.ru/2026/12/23/2303) |
 | Теорема № 1. Что сохраняется, когда меняется написание? | [Читать](01-Theorem-Invariant.md) | [Оригинал](https://proza.ru/2026/12/23/2352) |
 | Теорема № 2. Равновесие части и целого | [Читать](02-Theorem-Equilibrium.md) | [Оригинал](https://proza.ru/2026/12/25/2386) |
+| Электронный Страж. Рождение исследовательского инструментария | [Читать](03-Electronic-Guardian.md) | — |
+| Электронный Страж. Математическое приложение | [Читать](Electronic-Guardian-Mathematical-Appendix.md) | — |
 
 ## Research directions / Направления исследований
 
